@@ -9,8 +9,7 @@ const index = () => {
       <View style={styles.imageContainer}>
         <Image source={splash} style={styles.image} />
       </View>
-      <Link href="/login" style={styles.link}>Let's Start</Link>
-      
+      <Link href="/Login" style={styles.link}>Proceed!</Link>
     </View>
   )
 }
